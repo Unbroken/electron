@@ -759,3 +759,4 @@ cherry-pick-3ba6ecba77cc.patch
 cherry-pick-5cecdf4b316f.patch
 cherry-pick-d83ec3c16eab.patch
 cherry-pick-86d3403b4eb9.patch
+feat_font_render_hinting_windows.patch
